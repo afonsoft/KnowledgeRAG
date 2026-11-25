@@ -149,9 +149,9 @@
       },
       "Microsoft.NET.ILLink.Tasks": {
         "type": "Direct",
-        "requested": "[10.0.14, )",
-        "resolved": "10.0.14",
-        "contentHash": "3BhRiocOq2sU3ZYVIMnoSRK5w822LheWv3/mgXXFbdmzH/vdAAdRR/CpT7Kd3e7IC/7bpTgFfSvpmW3tHkHmVw=="
+        "requested": "[10.0.15, )",
+        "resolved": "10.0.15",
+        "contentHash": "u0WnRcZgBZYHlVFpbe/3Adpmb9rmNJ8/fmEwqc/xjB7fFppq+gfaLJd3Sdaw+J02zV0eP/T9dneQ3Dv5jWw6bw=="
       },
       "ModelContextProtocol.Extensions.Tasks": {
         "type": "Direct",
@@ -465,11 +465,6 @@
         "dependencies": {
           "SQLitePCLRaw.core": "2.1.12"
         }
-      },
-      "Microsoft.DotNet.HotReload.WebAssembly.Browser": {
-        "type": "Transitive",
-        "resolved": "10.0.114",
-        "contentHash": "/5vjMWPo2tTac0g8x6hh0fMu2OwU7rnUGhTeOtn52IwYzjLUGNWTde/jatpkNOsoufdZpgkpTdMV6EibfEoSTA=="
       },
       "Microsoft.EntityFrameworkCore": {
         "type": "Transitive",
@@ -910,8 +905,7 @@
           "BootstrapBlazor.FontAwesome": "[10.0.3, )",
           "KnowledgeHub.Shared": "[1.0.0, )",
           "Microsoft.AspNetCore.Components.WebAssembly": "[10.0.12, )",
-          "Microsoft.AspNetCore.SignalR.Client": "[10.0.12, )",
-          "Microsoft.DotNet.HotReload.WebAssembly.Browser": "[10.0.114, )"
+          "Microsoft.AspNetCore.SignalR.Client": "[10.0.12, )"
         }
       },
       "knowledgehub.mcpengine": {
